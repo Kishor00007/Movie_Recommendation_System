@@ -273,16 +273,12 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 🙏 Acknowledgments
 
+
 - [The Movie Database (TMDB)](https://www.themoviedb.org/) for providing the API
 - [Streamlit](https://streamlit.io/) for the amazing frontend framework
 - [FastAPI](https://fastapi.tiangolo.com/) for the high-performance backend framework
 
-## 📧 Contact
-
-Your Name - [@yourtwitter](https://twitter.com/yourtwitter)
-
-Project Link: [https://github.com/yourusername/Movie_Recommendation_System](https://github.com/yourusername/Movie_Recommendation_System)
-
 ---
 
 ⭐ **If you found this project helpful, please give it a star!** ⭐
+
